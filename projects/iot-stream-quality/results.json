@@ -1,0 +1,15 @@
+{
+  "received": 914,
+  "unique_sent": 846,
+  "missing_at_source": 54,
+  "strict": {
+    "accepted": 638,
+    "late": 250,
+    "duplicate": 26
+  },
+  "grace_3": {
+    "accepted": 815,
+    "late": 34,
+    "duplicate": 65
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "max_z": {
+    "precision": 0.323,
+    "recall": 0.128,
+    "false_alerts": 21
+  },
+  "mahalanobis": {
+    "precision": 0.74,
+    "recall": 0.949,
+    "false_alerts": 26
+  }
+}

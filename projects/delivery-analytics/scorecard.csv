@@ -1,0 +1,7 @@
+zone,shift,orders,late_rate,prep_min,travel_min
+West,dinner,509,0.4086,18.67,15.02
+East,dinner,525,0.3257,12.29,19.69
+East,lunch,493,0.3164,11.81,19.98
+Central,dinner,487,0.2094,12.33,15.05
+Central,lunch,487,0.1745,11.49,15.0
+West,lunch,499,0.1743,12.14,15.39

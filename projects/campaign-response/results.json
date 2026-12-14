@@ -1,0 +1,12 @@
+{
+  "response": {
+    "response_rate": 0.627,
+    "incremental_rate": 0.107,
+    "standard_error": 0.022
+  },
+  "uplift": {
+    "response_rate": 0.427,
+    "incremental_rate": 0.283,
+    "standard_error": 0.019
+  }
+}

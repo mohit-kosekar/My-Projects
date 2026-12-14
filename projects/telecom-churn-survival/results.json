@@ -1,0 +1,11 @@
+{
+  "events": 901,
+  "top_decile_events": 285,
+  "decile_lift": 3.172,
+  "mean_weekly_auc": 0.7455,
+  "coefficients": [
+    0.496,
+    0.843,
+    -0.498
+  ]
+}

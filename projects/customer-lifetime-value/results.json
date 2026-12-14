@@ -1,0 +1,6 @@
+{
+  "horizon_months": 6,
+  "constant_median_mae": 108.59,
+  "rfm_mae": 59.12,
+  "test_accounts": 700
+}

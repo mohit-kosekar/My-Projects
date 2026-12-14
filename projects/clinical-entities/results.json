@@ -1,0 +1,12 @@
+{
+  "dictionary": {
+    "f1": 0.632,
+    "false_positives": 7,
+    "misses": 0
+  },
+  "negation_window": {
+    "f1": 0.923,
+    "false_positives": 1,
+    "misses": 0
+  }
+}

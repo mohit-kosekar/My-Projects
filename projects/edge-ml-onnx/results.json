@@ -1,0 +1,6 @@
+{
+  "examples": 200,
+  "max_abs_error": 9.9e-08,
+  "decision_mismatches": 0,
+  "reference_1_0_minus1": 0.979169
+}

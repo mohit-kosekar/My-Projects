@@ -1,0 +1,8 @@
+// Import scorecard.csv as a table named scorecard. Add each measure separately.
+Orders Total = SUM(scorecard[orders])
+
+Weighted Late Rate = DIVIDE(SUMX(scorecard, scorecard[orders] * scorecard[late_rate]), [Orders Total])
+
+Mean Preparation Minutes = DIVIDE(SUMX(scorecard, scorecard[orders] * scorecard[prep_min]), [Orders Total])
+
+Mean Travel Minutes = DIVIDE(SUMX(scorecard, scorecard[orders] * scorecard[travel_min]), [Orders Total])

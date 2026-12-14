@@ -1,0 +1,31 @@
+{
+  "revenue": 54228,
+  "first": {
+    "direct": 0.0,
+    "email": 0.0,
+    "search": 19110.0,
+    "social": 18719.0,
+    "video": 16399.0
+  },
+  "last": {
+    "direct": 19951.0,
+    "email": 18726.0,
+    "search": 4392.0,
+    "social": 5788.0,
+    "video": 5371.0
+  },
+  "linear": {
+    "direct": 7966.0,
+    "email": 13382.0,
+    "search": 10907.0,
+    "social": 11543.83,
+    "video": 10429.17
+  },
+  "decay": {
+    "direct": 12152.38,
+    "email": 15928.86,
+    "search": 8333.43,
+    "social": 9287.29,
+    "video": 8526.05
+  }
+}

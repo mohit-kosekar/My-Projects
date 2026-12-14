@@ -1,0 +1,13 @@
+{
+  "test_cases": 81,
+  "lightgbm": {
+    "average_precision": 0.377,
+    "brier_score": 0.0622,
+    "positives_in_top_100": 36
+  },
+  "xgboost": {
+    "average_precision": 0.363,
+    "brier_score": 0.0625,
+    "positives_in_top_100": 37
+  }
+}

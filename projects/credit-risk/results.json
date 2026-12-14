@@ -1,0 +1,12 @@
+{
+  "logit": {
+    "auc": 0.762,
+    "brier": 0.1093,
+    "calibration_gap": 0.0018
+  },
+  "forest": {
+    "auc": 0.765,
+    "brier": 0.1111,
+    "calibration_gap": 0.0037
+  }
+}

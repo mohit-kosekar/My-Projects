@@ -1,0 +1,9 @@
+{
+  "horizon_days": 7,
+  "folds": 4,
+  "mae": {
+    "seasonal_naive": 11.18,
+    "arima": 10.62,
+    "prophet": 8.11
+  }
+}

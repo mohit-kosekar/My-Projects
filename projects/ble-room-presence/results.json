@@ -1,0 +1,14 @@
+{
+  "instantaneous": {
+    "frame_f1": 0.9609,
+    "false_entries": 3,
+    "hallway_passes": 43,
+    "missed_entries": 0
+  },
+  "causal_window": {
+    "frame_f1": 0.9689,
+    "false_entries": 2,
+    "hallway_passes": 43,
+    "missed_entries": 0
+  }
+}

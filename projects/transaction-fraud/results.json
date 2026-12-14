@@ -1,0 +1,14 @@
+{
+  "test_positives": 67,
+  "review_budget": 50,
+  "logit": {
+    "average_precision": 0.178,
+    "flagged_positives": 17,
+    "precision_at_50": 0.34
+  },
+  "forest": {
+    "average_precision": 0.278,
+    "flagged_positives": 25,
+    "precision_at_50": 0.5
+  }
+}

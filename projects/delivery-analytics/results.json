@@ -1,0 +1,19 @@
+{
+  "orders": 3000,
+  "highest_late_rate": {
+    "zone": "West",
+    "shift": "dinner",
+    "orders": 509,
+    "late_rate": 0.4086,
+    "prep_min": 18.67,
+    "travel_min": 15.02
+  },
+  "lowest_late_rate": {
+    "zone": "West",
+    "shift": "lunch",
+    "orders": 499,
+    "late_rate": 0.1743,
+    "prep_min": 12.14,
+    "travel_min": 15.39
+  }
+}

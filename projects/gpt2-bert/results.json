@@ -1,0 +1,12 @@
+{
+  "gpt2_training_loss": [
+    2.742,
+    0.4799
+  ],
+  "continuation": "the shipment arrives today",
+  "bert_training_loss": [
+    0.6929,
+    0.0009
+  ],
+  "correct_of_four": 4
+}
