@@ -1,27 +1,101 @@
-# Applied machine learning portfolio
+# Mohit Kosekar · AI/ML Engineer
 
-**Mohit Kosekar** · [GitHub](https://github.com/mohit-kosekar) · [LinkedIn](https://www.linkedin.com/in/mohit-kosekar)
+**Indoor positioning · Edge inference · Applied machine learning**
 
-A Bluetooth tag passes a doorway. A customer stops using a service. A student asks a question the help desk cannot answer. These 18 experiments explore how to turn those events into predictions, test the predictions, and decide when a model should stay silent.
+[Contact me on LinkedIn](https://www.linkedin.com/in/mohit-kosekar) · [Professional case studies](https://mohit-kosekar-data-scien-vey0ikg.gamma.site/) · [Project index](#project-index) · [Run the code](#quick-start)
 
-All examples use generated data or hand-written fixtures. These independent, AI-assisted implementations contain no employer code, operational data, or production benchmarks.
+I build machine learning models for Bluetooth-based indoor positioning in healthcare. My work spans signal quality, labeled data collection, temporal models and offline inference in C#/.NET. I previously worked on subscriber retention, customer value and healthcare analytics. I hold an MS in Data Analytics and Visualization from Yeshiva University.
 
-## Start with these projects
+## Featured work · Did the tag actually cross the doorway?
 
-| Experiment | What to inspect | Measured result |
+A tag stops just outside a room. A noisy bearing suggests it crossed the threshold. A false entry puts the tag in the wrong room, while waiting for additional evidence delays a real entry. My [indoor positioning lab](localization/) measures both errors.
+
+| Engineering question | Result on held-out synthetic data | Evidence |
 | --- | --- | --- |
-| [BLE doorway detection](projects/ble-room-presence/) | Array simulation, MUSIC, causal windows and held-out walks | 2 false entries across 43 simulated passes, down from 3 |
-| [Edge inference](projects/edge-ml-onnx/) | ONNX export and a .NET 8 parity test | All 200 Python and C# decisions matched |
-| [Subscriber churn](projects/telecom-churn-survival/) | Time-varying Cox model and PySpark validation | 3.17× lift in the weekly top decile |
-| [Career services assistant](projects/career-services-rag/) | Evidence retrieval, refusal and optional local generation | 9 of 10 retrieval and refusal cases passed |
+| Can ML improve triangulation? | The 90th percentile of position error fell from **59.18 cm to 39.60 cm**. The model fixed 10,606 frames and broke 2,250 at a 30 cm tolerance. | [Geometry and correction](localization/positioning.py) · [Metrics](localization/results/metrics.json) |
+| Should the network predict direction separately? | A two-head temporal convolutional network cut false entry sessions from **14 to 6** out of 500. Missed crossings rose from 24 to 29 out of 200. | [PyTorch models](localization/crossing.py) · [Evaluation](localization/README.md) |
+| Does the exported model behave the same offline? | Python and C# agreed on **7,200 of 7,200 frame decisions** across 120 additional sequences. This measures deployment consistency. | [ONNX export](localization/export.py) · [.NET replay](localization/edge/Program.cs) · [Timing](localization/results/dotnet.json) |
 
-![Two simulated tag trajectories and their estimated bearings](projects/ble-room-presence/walks.png)
+![False entry sessions and missed events for single-head and dual-head models under standard and higher noise](localization/results/tradeoff.png)
+
+**What I would choose.** For a system where false entries are especially costly, I would start with the two-head detector. If a crossing must be detected within 300 ms, I would start with the single-head model. Its event F1 was 0.797 versus 0.758 at that deadline. Both need validation on new layouts and real sensors.
+
+## More engineering work
+
+| Area | Example and finding | Stack |
+| --- | --- | --- |
+| Signal processing | [Room presence from complex I/Q samples](projects/ble-room-presence/) compares instantaneous angle estimates with a six-frame model across 100 walks. | NumPy, MUSIC, scikit-learn |
+| Customer retention | [Subscriber churn](projects/telecom-churn-survival/) captures 285 of 901 churn events in weekly top deciles, a 3.17× lift over random selection. | Time-varying Cox models, PySpark |
+| Applied AI | [Career services assistant](projects/career-services-rag/) tests when to cite a policy and when to decline. It documents the failed case and includes optional local generation. | TF-IDF, retrieval-augmented generation, Ollama |
+| Experimentation | [Campaign targeting](projects/campaign-response/) compares predicted response with incremental impact in a randomized simulation. | Python, causal inference, uplift modeling |
+| Data engineering | [Sensor stream quality](projects/iot-stream-quality/) compares late packet handling. [Delivery analytics](projects/delivery-analytics/) turns event data into an operations scorecard. | Python, SQL, Power BI measures |
+
+**Data and scope.** The lab and 18 demos are independent, AI-assisted implementations using synthetic data or hand-written examples. Reported results belong to these experiments. No employer code, customer records or internal performance figures are included. The original coursework is linked separately below.
+
+[Automated checks](https://github.com/mohit-kosekar/My-Projects/actions/workflows/test.yml) · [Lab setup and tests](localization/README.md#reproduce) · [Project index](#project-index)
+
+## Project index
+
+[Indoor positioning lab](localization/) · [Lab test suite](localization/tests/test_lab.py) · [Python demo tests](tests/test_portfolio.py)
+
+### Sensors and edge systems
+
+| Project | Evaluation question | Environment |
+| --- | --- | --- |
+| [BLE doorway detection](projects/ble-room-presence/) | Can a Bluetooth tag pass an open door without triggering a room entry? | Core |
+| [Python to .NET edge inference](projects/edge-ml-onnx/) | Does a deployed scoring model make the same decisions as its training pipeline? | Full |
+| [IoT stream quality](projects/iot-stream-quality/) | How much data does a strict arrival-order policy discard? | Core |
+| [Server telemetry anomalies](projects/server-anomalies/) | Can a server look normal on each metric while the combination is unusual? | Core |
+
+### Language and retrieval
+
+| Project | Evaluation question | Environment |
+| --- | --- | --- |
+| [Career services assistant](projects/career-services-rag/) | When should a student FAQ bot decline to answer? | Core |
+| [Clinical text extraction](projects/clinical-entities/) | Can a phrase matcher distinguish an affirmed symptom from a negated mention? | Full |
+| [Literacy standards retrieval](projects/ccss-matching/) | Which learning objectives best match a teacher’s short prompt? | Core |
+| [Tiny GPT-2 and BERT](projects/gpt2-bert/) | How do next-token prediction and bidirectional classification differ? | Full |
+
+### Forecasting and risk
+
+| Project | Evaluation question | Environment |
+| --- | --- | --- |
+| [Hospital demand forecasting](projects/hospital-demand/) | Can a forecasting model beat repeating last week’s daily volumes? | Full |
+| [Chronic risk model comparison](projects/chronic-risk/) | Which gradient booster finds more positive labels within a fixed review budget? | Full |
+| [Claims review ranking](projects/claims-review/) | Does a complex model outperform a service-specific cost rule? | Core |
+| [Credit risk under distribution shift](projects/credit-risk/) | Do ranking and probability quality agree when utilization rises? | Core |
+| [Transaction review prioritization](projects/transaction-fraud/) | How many anomalous transactions can a reviewer catch in 50 checks? | Core |
+
+### Retention, growth and operations
+
+| Project | Evaluation question | Environment |
+| --- | --- | --- |
+| [Early subscriber churn](projects/telecom-churn-survival/) | Which active subscribers have the greatest chance of leaving this week? | Core |
+| [Customer value forecasting](projects/customer-lifetime-value/) | How much gross margin might an account generate over the next six months? | Core |
+| [Multi-touch attribution](projects/marketing-attribution/) | How sensitive is channel credit to the attribution rule? | Core |
+| [Campaign targeting and uplift](projects/campaign-response/) | Who changes behavior because of an offer? | Core |
+| [Food delivery operations](projects/delivery-analytics/) | Which zone and shift have the highest late rate, and where is time spent? | Core |
+
+## How to read the results
+
+Each folder contains the experiment, its recorded JSON output, and a short discussion of assumptions and failure modes. Tests cover temporal leakage, risk-set membership, credit conservation, fallback behavior and more. The examples are educational. They are unsuitable for clinical, credit, or other real-world decisions about individuals.
+
+## Original notebooks
+
+These four original Jupyter notebooks are also available here.
+
+- [Cleaning a wine dataset](Mohit_Kosekar_Cleaning_a_Messy_Data_Set.ipynb) covers missing values, outliers and skew.
+- [Cross-validating regression models](Mohit_Kosekar_Cross_Validating_Regression_Model.ipynb) explores city fuel economy and predictor selection.
+- [Feature selection and dimensionality reduction](Mohit_Kosekar_Feature_Selection_%26_Dimensionality_Reduction.ipynb) examines online news shares.
+- [New York high school dropout prediction](Mohit_Kosekar_Project_1_Implementing_and_Evaluating_a_Series_of_Regression_Models.ipynb) compares regression models using graduation data.
 
 ## Quick start
 
-Use Python 3.12. The core suite runs 13 projects locally without API keys or model downloads.
+The [indoor positioning lab](localization/README.md#reproduce) has its own training and replay commands. For the 18 standalone demos, use Python 3.12. The core suite runs 13 projects locally without API keys or model downloads.
 
 ```bash
+git clone https://github.com/mohit-kosekar/My-Projects.git
+cd My-Projects
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
@@ -40,38 +114,10 @@ FULL_SUITE=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python -m unittest discove
 
 The optional [Spark check](projects/telecom-churn-survival/), [.NET runner](projects/edge-ml-onnx/), and [local language model](projects/career-services-rag/) have separate setup steps. Results are recorded per folder. Numerical results can vary slightly across platforms.
 
-## Project index
+## Team projects and data pipelines
 
-| Project | Evaluation question | Environment |
-| --- | --- | --- |
-| [BLE doorway detection](projects/ble-room-presence/) | Can a Bluetooth tag pass an open door without triggering a room entry? | Core |
-| [Career services assistant](projects/career-services-rag/) | When should a student FAQ bot decline to answer? | Core |
-| [Early subscriber churn](projects/telecom-churn-survival/) | Which active subscribers have the greatest chance of leaving this week? | Core |
-| [Python to .NET edge inference](projects/edge-ml-onnx/) | Does a deployed scoring model make the same decisions as its training pipeline? | Full |
-| [Clinical text extraction](projects/clinical-entities/) | Can a phrase matcher distinguish an affirmed symptom from a negated mention? | Full |
-| [Literacy standards retrieval](projects/ccss-matching/) | Which learning objectives best match a teacher’s short prompt? | Core |
-| [Customer value forecasting](projects/customer-lifetime-value/) | How much gross margin might an account generate over the next six months? | Core |
-| [Multi-touch attribution](projects/marketing-attribution/) | How sensitive is channel credit to the attribution rule? | Core |
-| [Chronic risk model comparison](projects/chronic-risk/) | Which gradient booster finds more positive labels within a fixed review budget? | Full |
-| [Hospital demand forecasting](projects/hospital-demand/) | Can a forecasting model beat repeating last week’s daily volumes? | Full |
-| [Tiny GPT-2 and BERT](projects/gpt2-bert/) | How do next-token prediction and bidirectional classification differ? | Full |
-| [Server telemetry anomalies](projects/server-anomalies/) | Can a server look normal on each metric while the combination is unusual? | Core |
-| [Credit risk under distribution shift](projects/credit-risk/) | Do ranking and probability quality agree when utilization rises? | Core |
-| [Transaction review prioritization](projects/transaction-fraud/) | How many anomalous transactions can a reviewer catch in 50 checks? | Core |
-| [Campaign targeting and uplift](projects/campaign-response/) | Who changes behavior because of an offer? | Core |
-| [Food delivery operations](projects/delivery-analytics/) | Which zone and shift have the highest late rate, and where is time spent? | Core |
-| [IoT stream quality](projects/iot-stream-quality/) | How much data does a strict arrival-order policy discard? | Core |
-| [Claims review ranking](projects/claims-review/) | Does a complex model outperform a service-specific cost rule? | Core |
-
-## How to read the results
-
-Each folder contains the experiment, its recorded JSON output, and a short discussion of assumptions and failure modes. Tests cover temporal leakage, risk-set membership, credit conservation, fallback behavior and more. The examples are educational. They are unsuitable for clinical, credit, or other real-world decisions about individuals.
-
-## My Data Science Projects
-
-These four original Jupyter notebooks are also available here.
-
-- [Cleaning a wine dataset](Mohit_Kosekar_Cleaning_a_Messy_Data_Set.ipynb) covers missing values, outliers and skew.
-- [Cross-validating regression models](Mohit_Kosekar_Cross_Validating_Regression_Model.ipynb) explores city fuel economy and predictor selection.
-- [Feature selection and dimensionality reduction](Mohit_Kosekar_Feature_Selection_%26_Dimensionality_Reduction.ipynb) examines online news shares.
-- [New York high school dropout prediction](Mohit_Kosekar_Project_1_Implementing_and_Evaluating_a_Series_of_Regression_Models.ipynb) compares regression models using graduation data.
+- [U.S. air quality analytics](https://github.com/mohit-kosekar/Air-Quality-Index-Findings-With-AWS-and-Tableau) · My role on the team included AWS architecture and warehouse schema design. The repository contains SQL, AWS Glue jobs and a Tableau workbook.
+- [NASA TechPort](https://github.com/mohit-kosekar/Analyzing-NASA-s-Technology-Projects) · Our team compared machine learning approaches to classifying technology projects from their descriptions.
+- [New York charities](https://github.com/mohit-kosekar/InformationArchitecture) · I collected public records with Selenium, transformed them with pandas and demonstrated an Amazon S3 upload.
+- [Online shopping intent](https://github.com/mohit-kosekar/Mohit_Project_2_DS) · I explored shopper behavior with clustering and support vector machines.
+- [Food image classification](https://github.com/mohit-kosekar/Mohit_Project_3_DS) · I trained a fastai model to distinguish pizza from pasta.

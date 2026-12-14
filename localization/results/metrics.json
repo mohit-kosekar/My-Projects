@@ -1,0 +1,277 @@
+{
+  "position": {
+    "geometry_only": {
+      "threshold": 0.1,
+      "radius_m": 0.3,
+      "standard": {
+        "frames": 36000,
+        "baseline_m": [
+          0.2822,
+          0.5918,
+          0.7295
+        ],
+        "corrected_m": [
+          0.2047,
+          0.4115,
+          0.4976
+        ],
+        "fixed": 10127,
+        "broken": 2463,
+        "net": 7664,
+        "net_percentage_points": 21.289,
+        "net_ci95_points": [
+          20.428,
+          22.14
+        ],
+        "override_fraction": 0.9981
+      },
+      "stress": {
+        "frames": 36000,
+        "baseline_m": [
+          0.446,
+          0.9531,
+          1.2021
+        ],
+        "corrected_m": [
+          0.3475,
+          0.7205,
+          0.8823
+        ],
+        "fixed": 7058,
+        "broken": 2372,
+        "net": 4686,
+        "net_percentage_points": 13.017,
+        "net_ci95_points": [
+          12.357,
+          13.649
+        ],
+        "override_fraction": 0.9987
+      }
+    },
+    "sensor_features": {
+      "threshold": 0.15,
+      "radius_m": 0.3,
+      "standard": {
+        "frames": 36000,
+        "baseline_m": [
+          0.2822,
+          0.5918,
+          0.7295
+        ],
+        "corrected_m": [
+          0.1973,
+          0.396,
+          0.4751
+        ],
+        "fixed": 10606,
+        "broken": 2250,
+        "net": 8356,
+        "net_percentage_points": 23.211,
+        "net_ci95_points": [
+          22.362,
+          24.046
+        ],
+        "override_fraction": 0.9973
+      },
+      "stress": {
+        "frames": 36000,
+        "baseline_m": [
+          0.446,
+          0.9531,
+          1.2021
+        ],
+        "corrected_m": [
+          0.3402,
+          0.691,
+          0.8315
+        ],
+        "fixed": 7569,
+        "broken": 2505,
+        "net": 5064,
+        "net_percentage_points": 14.067,
+        "net_ci95_points": [
+          13.424,
+          14.725
+        ],
+        "override_fraction": 0.9986
+      }
+    }
+  },
+  "events": {
+    "geometry": {
+      "threshold": 0.5,
+      "standard": {
+        "exact_sessions": 434,
+        "sessions": 600,
+        "true_events": 200,
+        "matched": 145,
+        "missed": 55,
+        "extra_alarms": 221,
+        "event_f1": 0.5124,
+        "median_delay_s": 0.4,
+        "false_entry_sessions": 109,
+        "nonentry_sessions": 500,
+        "errors_by_case": {
+          "enter": 16,
+          "exit": 47,
+          "pass": 62,
+          "stop": 14,
+          "reverse": 1,
+          "inside": 26
+        },
+        "event_f1_by_deadline": {
+          "0.3": 0.2509,
+          "0.6": 0.5124,
+          "1.0": 0.6466
+        }
+      },
+      "stress": {
+        "exact_sessions": 283,
+        "sessions": 600,
+        "true_events": 200,
+        "matched": 127,
+        "missed": 73,
+        "extra_alarms": 826,
+        "event_f1": 0.2203,
+        "median_delay_s": 0.3,
+        "false_entry_sessions": 237,
+        "nonentry_sessions": 500,
+        "errors_by_case": {
+          "enter": 46,
+          "exit": 48,
+          "pass": 90,
+          "stop": 44,
+          "reverse": 12,
+          "inside": 77
+        },
+        "event_f1_by_deadline": {
+          "0.3": 0.1405,
+          "0.6": 0.2203,
+          "1.0": 0.2689
+        }
+      }
+    },
+    "single": {
+      "threshold": 0.95,
+      "standard": {
+        "exact_sessions": 562,
+        "sessions": 600,
+        "true_events": 200,
+        "matched": 176,
+        "missed": 24,
+        "extra_alarms": 33,
+        "event_f1": 0.8606,
+        "median_delay_s": 0.1,
+        "false_entry_sessions": 14,
+        "nonentry_sessions": 500,
+        "errors_by_case": {
+          "enter": 11,
+          "exit": 13,
+          "pass": 0,
+          "stop": 13,
+          "reverse": 1,
+          "inside": 0
+        },
+        "event_f1_by_deadline": {
+          "0.3": 0.7971,
+          "0.6": 0.8606,
+          "1.0": 0.8606
+        }
+      },
+      "stress": {
+        "exact_sessions": 523,
+        "sessions": 600,
+        "true_events": 200,
+        "matched": 151,
+        "missed": 49,
+        "extra_alarms": 64,
+        "event_f1": 0.7277,
+        "median_delay_s": 0.2,
+        "false_entry_sessions": 28,
+        "nonentry_sessions": 500,
+        "errors_by_case": {
+          "enter": 28,
+          "exit": 21,
+          "pass": 0,
+          "stop": 20,
+          "reverse": 8,
+          "inside": 0
+        },
+        "event_f1_by_deadline": {
+          "0.3": 0.6072,
+          "0.6": 0.7277,
+          "1.0": 0.7325
+        }
+      }
+    },
+    "dual": {
+      "threshold": 0.9,
+      "standard": {
+        "exact_sessions": 565,
+        "sessions": 600,
+        "true_events": 200,
+        "matched": 171,
+        "missed": 29,
+        "extra_alarms": 22,
+        "event_f1": 0.8702,
+        "median_delay_s": 0.2,
+        "false_entry_sessions": 6,
+        "nonentry_sessions": 500,
+        "errors_by_case": {
+          "enter": 12,
+          "exit": 17,
+          "pass": 0,
+          "stop": 6,
+          "reverse": 0,
+          "inside": 0
+        },
+        "event_f1_by_deadline": {
+          "0.3": 0.7583,
+          "0.6": 0.8702,
+          "1.0": 0.8702
+        }
+      },
+      "stress": {
+        "exact_sessions": 524,
+        "sessions": 600,
+        "true_events": 200,
+        "matched": 142,
+        "missed": 58,
+        "extra_alarms": 54,
+        "event_f1": 0.7172,
+        "median_delay_s": 0.2,
+        "false_entry_sessions": 18,
+        "nonentry_sessions": 500,
+        "errors_by_case": {
+          "enter": 35,
+          "exit": 23,
+          "pass": 0,
+          "stop": 13,
+          "reverse": 5,
+          "inside": 0
+        },
+        "event_f1_by_deadline": {
+          "0.3": 0.596,
+          "0.6": 0.7172,
+          "1.0": 0.7273
+        }
+      }
+    },
+    "dual_minus_single": {
+      "standard": {
+        "points": 0.5,
+        "ci95": [
+          -1.5,
+          2.33
+        ]
+      },
+      "stress": {
+        "points": 0.17,
+        "ci95": [
+          -1.83,
+          2.0
+        ]
+      }
+    }
+  }
+}

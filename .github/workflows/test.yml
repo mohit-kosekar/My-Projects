@@ -33,3 +33,34 @@ jobs:
         run: |
           python -c "from main import run; print(run(write=True))"
           dotnet run
+  localization:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+    defaults:
+      run:
+        working-directory: localization
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: localization/requirements.txt
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - name: Install CPU dependencies
+        run: |
+          python -m pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements.txt
+      - name: Check causality, event matching and metrics
+        run: python -m unittest discover -s tests -v
+      - name: Train on generated walks and verify ONNX
+        run: |
+          python run.py
+          python export.py
+      - name: Verify .NET replay against PyTorch
+        run: dotnet run --configuration Release --project edge
