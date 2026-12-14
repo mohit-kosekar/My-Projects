@@ -1,0 +1,83 @@
+{
+  "inputs_sha256": {
+    "quality.py": "54d310540670756a065a05aea230406b58702e722b46a3c9032159b676db5c8a",
+    "rules.json": "ce3c9a62527e92049c96fd179b7b412fcc793d38d23b80cddb2e50726b5ede6c",
+    "simulation.py": "0b9f104f446b8e668016c28d974d61f74cedff9d92005daef71cb42f7e033882",
+    "studies.py": "ecc3dd8b09bc665384073131eceb57a9ed6228d5b335668c491f8830ceac6b1d",
+    "requirements.txt": "b095f0eac973aee89246dbddb887ab624421f4cb1c76878a0f6b6c0aaae0a5b8"
+  },
+  "metrics": {
+    "calibration_radians": [
+      0.13136,
+      0.13527,
+      0.13496
+    ],
+    "dev_p99_radians": [
+      1.1137,
+      1.1056,
+      1.1026
+    ],
+    "dev_raw": {
+      "p50_m": 0.31868,
+      "p90_m": 1.28866,
+      "held_fraction": 0.0,
+      "injected_recall": 0.0,
+      "clean_held_fraction": 0.0
+    },
+    "validation": {
+      "sensitive": {
+        "multiplier": 0.75,
+        "status": "warn",
+        "p50_m": 0.28867,
+        "p90_m": 0.65006,
+        "held_fraction": 0.15396,
+        "injected_recall": 0.85185,
+        "clean_held_fraction": 0.12488
+      },
+      "moderate": {
+        "multiplier": 1.5,
+        "status": "pass",
+        "p50_m": 0.28838,
+        "p90_m": 0.60941,
+        "held_fraction": 0.04948,
+        "injected_recall": 0.95093,
+        "clean_held_fraction": 0.01192
+      },
+      "conservative": {
+        "multiplier": 2.5,
+        "status": "pass",
+        "p50_m": 0.29057,
+        "p90_m": 0.61971,
+        "held_fraction": 0.04348,
+        "injected_recall": 0.95463,
+        "clean_held_fraction": 0.00552
+      },
+      "permissive": {
+        "multiplier": 5.0,
+        "status": "pass",
+        "p50_m": 0.30005,
+        "p90_m": 0.71764,
+        "held_fraction": 0.02974,
+        "injected_recall": 0.675,
+        "clean_held_fraction": 0.00285
+      }
+    },
+    "candidate_for_review": "moderate",
+    "test_raw": {
+      "p50_m": 0.31431,
+      "p90_m": 1.27593,
+      "held_fraction": 0.0,
+      "injected_recall": 0.0,
+      "clean_held_fraction": 0.0
+    },
+    "test_selected": {
+      "p50_m": 0.28172,
+      "p90_m": 0.58908,
+      "held_fraction": 0.04907,
+      "injected_recall": 0.94683,
+      "clean_held_fraction": 0.01196
+    },
+    "test_status": "pass",
+    "automatic_deployment": false
+  }
+}

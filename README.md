@@ -16,6 +16,8 @@ A tag stops just outside a room. A noisy bearing suggests it crossed the thresho
 | Should the network predict direction separately? | A two-head temporal convolutional network cut false entry sessions from **14 to 6** out of 500. Missed crossings rose from 24 to 29 out of 200. | [PyTorch models](localization/crossing.py) · [Evaluation](localization/README.md) |
 | Does the exported model behave the same offline? | Python and C# agreed on **7,200 of 7,200 frame decisions** across 120 additional sequences. This measures deployment consistency. | [ONNX export](localization/export.py) · [.NET replay](localization/edge/Program.cs) · [Timing](localization/results/dotnet.json) |
 
+[Ten engineering questions and results](localization/STUDIES.md) · [Architecture](localization/README.md#architecture) · [Reproduce the lab](localization/README.md#reproduce)
+
 ![False entry sessions and missed events for single-head and dual-head models under standard and higher noise](localization/results/tradeoff.png)
 
 **What I would choose.** For a system where false entries are especially costly, I would start with the two-head detector. If a crossing must be detected within 300 ms, I would start with the single-head model. Its event F1 was 0.797 versus 0.758 at that deadline. Both need validation on new layouts and real sensors.
@@ -36,7 +38,7 @@ A tag stops just outside a room. A noisy bearing suggests it crossed the thresho
 
 ## Project index
 
-[Indoor positioning lab](localization/) · [Lab test suite](localization/tests/test_lab.py) · [Python demo tests](tests/test_portfolio.py)
+[Indoor positioning lab](localization/) · [Signal quality, tracking and model evaluation](localization/STUDIES.md) · [Lab tests](localization/tests/test_lab.py) · [Python demo tests](tests/test_portfolio.py)
 
 ### Sensors and edge systems
 

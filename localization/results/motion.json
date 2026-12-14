@@ -1,0 +1,34 @@
+{
+  "inputs_sha256": {
+    "motion.py": "54344aba710c39caa5c5d295e19d871478b1455891b7ba12f60346f826755d6f",
+    "simulation.py": "0b9f104f446b8e668016c28d974d61f74cedff9d92005daef71cb42f7e033882",
+    "studies.py": "ecc3dd8b09bc665384073131eceb57a9ed6228d5b335668c491f8830ceac6b1d",
+    "requirements.txt": "b095f0eac973aee89246dbddb887ab624421f4cb1c76878a0f6b6c0aaae0a5b8"
+  },
+  "metrics": {
+    "raw": {
+      "rmse_m": 0.6307,
+      "rest_jitter_m": 0.3686,
+      "median_first_crossing_offset_s": -0.15,
+      "missed": 0
+    },
+    "mean_5": {
+      "rmse_m": 0.3211,
+      "rest_jitter_m": 0.146,
+      "median_first_crossing_offset_s": 0.2,
+      "missed": 0
+    },
+    "kalman": {
+      "rmse_m": 0.3437,
+      "rest_jitter_m": 0.1841,
+      "median_first_crossing_offset_s": 0.0,
+      "missed": 0
+    },
+    "gated": {
+      "rmse_m": 0.2026,
+      "rest_jitter_m": 0.1285,
+      "median_first_crossing_offset_s": 0.0,
+      "missed": 0
+    }
+  }
+}

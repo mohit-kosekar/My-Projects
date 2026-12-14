@@ -1,4 +1,4 @@
-[Portfolio](../README.md) · [Metrics](results/metrics.json) · [Run locally](#reproduce)
+[Portfolio](../README.md) · [Signal and tracking studies](STUDIES.md) · [Metrics](results/metrics.json) · [Run locally](#reproduce)
 
 # Indoor positioning and doorway crossings
 
@@ -60,7 +60,7 @@ The richer model gained 8,356 frames within 30 cm, or 23.21 percentage points. T
 
 [Export](export.py) the trained two-head model to an ONNX graph with one input of shape (1, 11, 60). The [C# runner](edge/Program.cs) checks raw logits against PyTorch and independently implements the alert policy. It fails on an error over 0.0001 or any differing frame decision.
 
-Across 120 additional sessions, Python ONNX Runtime and .NET each matched all 7,200 PyTorch frame decisions. These include background frames. Agreement measures deployment consistency, not accuracy against truth. The [.NET timing file](results/dotnet.json) records model load, first call and percentiles for 110 warm calls after 10 discarded calls. One call processes a full six-second sequence in memory. Hardware and runtime affect the timing. No network or live sensor latency is included.
+Across 120 additional sessions, Python ONNX Runtime and .NET each matched all 7,200 PyTorch frame decisions. These include background frames. Agreement measures deployment consistency. Accuracy requires a separate comparison with ground truth. The [.NET timing file](results/dotnet.json) records model load, first call and percentiles for 110 warm calls after 10 discarded calls. One call processes a full six-second sequence in memory. Hardware and runtime affect the timing. No network or live sensor latency is included.
 
 ## Reproduce
 
@@ -74,13 +74,14 @@ python -m pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/
 python -m pip install -r requirements.txt
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
 python -m unittest discover -s tests -v
+python studies.py
 python run.py
 python plot.py
 python export.py
 dotnet run --configuration Release --project edge
 ```
 
-Ten tests check geometry, causality, event timing, one-to-one matching for single-crossing walks, duplicate penalties, direction, reproducibility and accounting. Numerical values may vary across hardware and package builds.
+Twenty tests check signal processing, cleaning rules, study inputs, geometry, causality, event timing, one-to-one matching for single-crossing walks, duplicate penalties, direction, reproducibility and accounting. Numerical values may vary across hardware and package builds.
 
 ## Data and limits
 

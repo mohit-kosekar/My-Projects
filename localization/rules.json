@@ -1,0 +1,6 @@
+{
+  "sensitive": {"multiplier": 0.75},
+  "moderate": {"multiplier": 1.5},
+  "conservative": {"multiplier": 2.5},
+  "permissive": {"multiplier": 5}
+}

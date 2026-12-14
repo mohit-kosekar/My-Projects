@@ -1,0 +1,37 @@
+{
+  "inputs_sha256": {
+    "evaluation.py": "4f41e7788e6ed4e588a8de472d77acd966880f06006328a92abe7a1f09c4186b",
+    "studies.py": "ecc3dd8b09bc665384073131eceb57a9ed6228d5b335668c491f8830ceac6b1d",
+    "requirements.txt": "b095f0eac973aee89246dbddb887ab624421f4cb1c76878a0f6b6c0aaae0a5b8"
+  },
+  "metrics": {
+    "0.1": {
+      "event_f1": 0.0842,
+      "interval": [
+        0.0613,
+        0.1092
+      ]
+    },
+    "0.3": {
+      "event_f1": 0.4565,
+      "interval": [
+        0.4185,
+        0.4963
+      ]
+    },
+    "0.6": {
+      "event_f1": 0.8943,
+      "interval": [
+        0.8717,
+        0.9166
+      ]
+    },
+    "1.0": {
+      "event_f1": 0.9149,
+      "interval": [
+        0.8953,
+        0.9335
+      ]
+    }
+  }
+}

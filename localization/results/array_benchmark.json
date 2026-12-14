@@ -1,0 +1,51 @@
+{
+  "inputs_sha256": {
+    "array_benchmark.py": "585dd7b580ec9c5e48153d6773f8a39bf3d443885df17cd0c0d9423fcdbccf6b",
+    "studies.py": "ecc3dd8b09bc665384073131eceb57a9ed6228d5b335668c491f8830ceac6b1d",
+    "requirements.txt": "b095f0eac973aee89246dbddb887ab624421f4cb1c76878a0f6b6c0aaae0a5b8"
+  },
+  "metrics": [
+    {
+      "reflection_amplitude": 0.0,
+      "snr_db": 0,
+      "bartlett_rmse_deg": 0.678,
+      "music_rmse_deg": 0.699,
+      "smoothed_rmse_deg": 0.796
+    },
+    {
+      "reflection_amplitude": 0.0,
+      "snr_db": 10,
+      "bartlett_rmse_deg": 0.336,
+      "music_rmse_deg": 0.337,
+      "smoothed_rmse_deg": 0.361
+    },
+    {
+      "reflection_amplitude": 0.0,
+      "snr_db": 20,
+      "bartlett_rmse_deg": 0.29,
+      "music_rmse_deg": 0.29,
+      "smoothed_rmse_deg": 0.295
+    },
+    {
+      "reflection_amplitude": 0.65,
+      "snr_db": 0,
+      "bartlett_rmse_deg": 3.45,
+      "music_rmse_deg": 3.445,
+      "smoothed_rmse_deg": 2.146
+    },
+    {
+      "reflection_amplitude": 0.65,
+      "snr_db": 10,
+      "bartlett_rmse_deg": 3.354,
+      "music_rmse_deg": 3.354,
+      "smoothed_rmse_deg": 0.463
+    },
+    {
+      "reflection_amplitude": 0.65,
+      "snr_db": 20,
+      "bartlett_rmse_deg": 3.387,
+      "music_rmse_deg": 3.387,
+      "smoothed_rmse_deg": 0.305
+    }
+  ]
+}

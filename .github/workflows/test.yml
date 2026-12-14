@@ -58,6 +58,8 @@ jobs:
           python -m pip install -r requirements.txt
       - name: Check causality, event matching and metrics
         run: python -m unittest discover -s tests -v
+      - name: Reproduce sensor and evaluation studies
+        run: python studies.py
       - name: Train on generated walks and verify ONNX
         run: |
           python run.py
