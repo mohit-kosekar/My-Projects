@@ -16,7 +16,7 @@ A student asks about ID for a flight. The retriever finds an ID requirement for 
 
 Across 48 hand-written questions, incorrect policy matches fell from **15 to 6** on the 24 questions the assistant should decline. It still found the right policy for **21 of 24** answerable questions, down from 24. The evaluation runs offline. Both optional LLM integrations have mocked tests.
 
-[See the failure cases](projects/career-services-rag/evaluation.json) · [Run the comparison](projects/career-services-rag/evaluate.py) · [Inspect the Azure OpenAI adapter](projects/career-services-rag/generate.py)
+[See the failure cases](projects/career-services-rag/evaluation.json) · [Run the comparison](projects/career-services-rag/evaluate.py) · [LLM evaluation harness](projects/career-services-rag/llm_eval.py) · [Inspect the Azure OpenAI adapter](projects/career-services-rag/generate.py)
 
 ### [Indoor positioning lab](localization/) · Did the tag actually cross the doorway?
 

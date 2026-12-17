@@ -66,3 +66,24 @@ python generate.py "How do I request a CV review?" --provider ollama --model qwe
 ```
 
 The local adapter also uses simulated responses in tests. This independent project has no university affiliation.
+
+## LLM evaluation and prompt engineering
+
+The retrieval experiment found six cases in which the right topic led to a policy with no answer. To isolate the model's decision, [the answer evaluation harness](llm_eval.py) supplies a fixed policy for two questions. One asks for a fact in the text. The other asks for a missing detail. The system prompt tells the model to answer from the policy or reply with “I do not know.”
+
+Across six policies, the script checks six answers for required phrases and six refusals for an exact response after punctuation and case normalization. The review output pairs each question, passage and reply. A phrase can appear in an incorrect answer, and a valid paraphrase can miss a phrase. Review the full responses before interpreting a score as factual accuracy.
+
+To test the scorer offline, run this command from this directory.
+
+```bash
+python llm_eval.py --responses example_responses.json
+```
+
+These are hand-written test fixtures. The scorer should flag two deliberate mistakes, an invented turnaround time and an incorrect cancellation instruction. The [regression tests](../../tests/test_llm_eval.py) verify both failures. No live model results are claimed.
+
+To collect model responses using the setup above, choose one command. Each run makes 12 requests. The Azure option may incur charges. The commands save the model identifier, system prompt and per-question output locally.
+
+```bash
+python llm_eval.py --provider ollama --model qwen2.5:0.5b > ollama-report.json
+python llm_eval.py --provider azure > azure-report.json
+```
