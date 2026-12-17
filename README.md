@@ -1,19 +1,31 @@
 # Mohit Kosekar · AI/ML Engineer
 
-**Indoor positioning · Edge inference · Applied machine learning**
+**Applied AI · Retrieval-augmented generation · Indoor positioning · Edge inference**
 
 [Contact me on LinkedIn](https://www.linkedin.com/in/mohit-kosekar) · [Professional case studies](https://mohit-kosekar-data-scien-vey0ikg.gamma.site/) · [Project index](#project-index) · [Run the code](#quick-start)
 
 I build machine learning models for Bluetooth-based indoor positioning in healthcare. My work spans signal quality, labeled data collection, temporal models and offline inference in C#/.NET. I previously worked on subscriber retention, customer value and healthcare analytics. I hold an MS in Data Analytics and Visualization from Yeshiva University.
 
-## Featured work · Did the tag actually cross the doorway?
+## Featured projects
+
+### [Career services RAG assistant](projects/career-services-rag/)
+
+**Python · scikit-learn · Azure OpenAI · Ollama**
+
+A student asks about ID for a flight. The retriever finds an ID requirement for a career fair. I tested whether requiring a second matching word could catch mistakes like this before calling an LLM.
+
+Across 48 hand-written questions, incorrect policy matches fell from **15 to 6** on the 24 questions the assistant should decline. It still found the right policy for **21 of 24** answerable questions, down from 24. The evaluation runs offline. Both optional LLM integrations have mocked tests.
+
+[See the failure cases](projects/career-services-rag/evaluation.json) · [Run the comparison](projects/career-services-rag/evaluate.py) · [Inspect the Azure OpenAI adapter](projects/career-services-rag/generate.py)
+
+### [Indoor positioning lab](localization/) · Did the tag actually cross the doorway?
 
 A tag stops just outside a room. A noisy bearing suggests it crossed the threshold. A false entry puts the tag in the wrong room, while waiting for additional evidence delays a real entry. My [indoor positioning lab](localization/) measures both errors.
 
 | Engineering question | Result on held-out synthetic data | Evidence |
 | --- | --- | --- |
 | Can ML improve triangulation? | The 90th percentile of position error fell from **59.18 cm to 39.60 cm**. The model fixed 10,606 frames and broke 2,250 at a 30 cm tolerance. | [Geometry and correction](localization/positioning.py) · [Metrics](localization/results/metrics.json) |
-| Should the network predict direction separately? | A two-head temporal convolutional network cut false entry sessions from **14 to 6** out of 500. Missed crossings rose from 24 to 29 out of 200. | [PyTorch models](localization/crossing.py) · [Evaluation](localization/README.md) |
+| Should the network predict direction separately? | A two-head PyTorch temporal convolutional network cut false entry sessions from **14 to 6** out of 500. Missed crossings rose from 24 to 29 out of 200. | [PyTorch models](localization/crossing.py) · [Evaluation](localization/README.md) |
 | Does the exported model behave the same offline? | Python and C# agreed on **7,200 of 7,200 frame decisions** across 120 additional sequences. This measures deployment consistency. | [ONNX export](localization/export.py) · [.NET replay](localization/edge/Program.cs) · [Timing](localization/results/dotnet.json) |
 
 [Ten engineering questions and results](localization/STUDIES.md) · [Architecture](localization/README.md#architecture) · [Reproduce the lab](localization/README.md#reproduce)
@@ -28,7 +40,7 @@ A tag stops just outside a room. A noisy bearing suggests it crossed the thresho
 | --- | --- | --- |
 | Signal processing | [Room presence from complex I/Q samples](projects/ble-room-presence/) compares instantaneous angle estimates with a six-frame model across 100 walks. | NumPy, MUSIC, scikit-learn |
 | Customer retention | [Subscriber churn](projects/telecom-churn-survival/) captures 285 of 901 churn events in weekly top deciles, a 3.17× lift over random selection. | Time-varying Cox models, PySpark |
-| Applied AI | [Career services assistant](projects/career-services-rag/) tests when to cite a policy and when to decline. It documents the failed case and includes optional local generation. | TF-IDF, retrieval-augmented generation, Ollama |
+| Applied AI | [Tiny GPT-2 and BERT](projects/gpt2-bert/) compares next-token prediction with bidirectional classification on a controlled vocabulary. | PyTorch, Hugging Face Transformers |
 | Experimentation | [Campaign targeting](projects/campaign-response/) compares predicted response with incremental impact in a randomized simulation. | Python, causal inference, uplift modeling |
 | Data engineering | [Sensor stream quality](projects/iot-stream-quality/) compares late packet handling. [Delivery analytics](projects/delivery-analytics/) turns event data into an operations scorecard. | Python, SQL, Power BI measures |
 

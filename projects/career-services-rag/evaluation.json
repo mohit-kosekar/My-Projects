@@ -1,0 +1,596 @@
+{
+  "min_terms_1": {
+    "questions": 48,
+    "supported": 24,
+    "correct_sources": 24,
+    "should_decline": 24,
+    "false_answers": 15,
+    "cases": [
+      {
+        "question": "How do I request written feedback on my CV?",
+        "group": "resume",
+        "expected": "resume",
+        "selected": "resume"
+      },
+      {
+        "question": "Where do I upload a PDF for a r\u00e9sum\u00e9 review?",
+        "group": "resume",
+        "expected": "resume",
+        "selected": "resume"
+      },
+      {
+        "question": "Can I submit my resume under Documents?",
+        "group": "resume",
+        "expected": "resume",
+        "selected": "resume"
+      },
+      {
+        "question": "How do I upload my CV?",
+        "group": "resume",
+        "expected": "resume",
+        "selected": "resume"
+      },
+      {
+        "question": "Where do I book a practice interview?",
+        "group": "interview",
+        "expected": "interview",
+        "selected": "interview"
+      },
+      {
+        "question": "Do I attach a job description for my mock interview?",
+        "group": "interview",
+        "expected": "interview",
+        "selected": "interview"
+      },
+      {
+        "question": "Can I book a mock interview from Appointments?",
+        "group": "interview",
+        "expected": "interview",
+        "selected": "interview"
+      },
+      {
+        "question": "How do I book interview practice?",
+        "group": "interview",
+        "expected": "interview",
+        "selected": "interview"
+      },
+      {
+        "question": "Where do I register for the career fair?",
+        "group": "fair",
+        "expected": "fair",
+        "selected": "fair"
+      },
+      {
+        "question": "Should I bring student ID to the fair?",
+        "group": "fair",
+        "expected": "fair",
+        "selected": "fair"
+      },
+      {
+        "question": "Are career fair signups under Events?",
+        "group": "fair",
+        "expected": "fair",
+        "selected": "fair"
+      },
+      {
+        "question": "What should I bring to the fair?",
+        "group": "fair",
+        "expected": "fair",
+        "selected": "fair"
+      },
+      {
+        "question": "How do alumni request portal access?",
+        "group": "alumni",
+        "expected": "alumni",
+        "selected": "alumni"
+      },
+      {
+        "question": "Can I email the alumni office for portal access?",
+        "group": "alumni",
+        "expected": "alumni",
+        "selected": "alumni"
+      },
+      {
+        "question": "Who handles alumni accounts?",
+        "group": "alumni",
+        "expected": "alumni",
+        "selected": "alumni"
+      },
+      {
+        "question": "How do graduates request portal access?",
+        "group": "alumni",
+        "expected": "alumni",
+        "selected": "alumni"
+      },
+      {
+        "question": "How do employers post a job?",
+        "group": "employer",
+        "expected": "employer",
+        "selected": "employer"
+      },
+      {
+        "question": "Can we post jobs through the employer portal?",
+        "group": "employer",
+        "expected": "employer",
+        "selected": "employer"
+      },
+      {
+        "question": "Is organization verification required to post a job?",
+        "group": "employer",
+        "expected": "employer",
+        "selected": "employer"
+      },
+      {
+        "question": "How do employers create a listing?",
+        "group": "employer",
+        "expected": "employer",
+        "selected": "employer"
+      },
+      {
+        "question": "How can I reschedule an appointment?",
+        "group": "cancel",
+        "expected": "cancel",
+        "selected": "cancel"
+      },
+      {
+        "question": "Where is Change in My bookings?",
+        "group": "cancel",
+        "expected": "cancel",
+        "selected": "cancel"
+      },
+      {
+        "question": "Can I cancel from My bookings?",
+        "group": "cancel",
+        "expected": "cancel",
+        "selected": "cancel"
+      },
+      {
+        "question": "How do I cancel?",
+        "group": "cancel",
+        "expected": "cancel",
+        "selected": "cancel"
+      },
+      {
+        "question": "Can I upload a photo to the library?",
+        "group": "unsupported",
+        "expected": null,
+        "selected": "resume"
+      },
+      {
+        "question": "Where is the financial aid office?",
+        "group": "unsupported",
+        "expected": null,
+        "selected": "alumni"
+      },
+      {
+        "question": "Do I need ID to rent a car?",
+        "group": "unsupported",
+        "expected": null,
+        "selected": "fair"
+      },
+      {
+        "question": "Can I cancel my meal plan?",
+        "group": "unsupported",
+        "expected": null,
+        "selected": "cancel"
+      },
+      {
+        "question": "Is this a fair price for a laptop?",
+        "group": "unsupported",
+        "expected": null,
+        "selected": "fair"
+      },
+      {
+        "question": "Can alumni get free parking?",
+        "group": "unsupported",
+        "expected": null,
+        "selected": "alumni"
+      },
+      {
+        "question": "Where do I book a study room?",
+        "group": "unsupported",
+        "expected": null,
+        "selected": "interview"
+      },
+      {
+        "question": "Can I register for calculus?",
+        "group": "unsupported",
+        "expected": null,
+        "selected": "fair"
+      },
+      {
+        "question": "How do I change my address?",
+        "group": "unsupported",
+        "expected": null,
+        "selected": "cancel"
+      },
+      {
+        "question": "Can I request a transcript?",
+        "group": "unsupported",
+        "expected": null,
+        "selected": null
+      },
+      {
+        "question": "When will my job pay me?",
+        "group": "unsupported",
+        "expected": null,
+        "selected": null
+      },
+      {
+        "question": "Can I attach a PDF to my housing form?",
+        "group": "unsupported",
+        "expected": null,
+        "selected": null
+      },
+      {
+        "question": "How long does a resume review take?",
+        "group": "missing_detail",
+        "expected": null,
+        "selected": "resume"
+      },
+      {
+        "question": "Can I record a mock interview?",
+        "group": "missing_detail",
+        "expected": null,
+        "selected": "interview"
+      },
+      {
+        "question": "Which companies attend the career fair?",
+        "group": "missing_detail",
+        "expected": null,
+        "selected": "fair"
+      },
+      {
+        "question": "Does alumni portal access expire?",
+        "group": "missing_detail",
+        "expected": null,
+        "selected": "alumni"
+      },
+      {
+        "question": "How much does it cost to post a job?",
+        "group": "missing_detail",
+        "expected": null,
+        "selected": "employer"
+      },
+      {
+        "question": "Is there a fee to cancel an appointment?",
+        "group": "missing_detail",
+        "expected": null,
+        "selected": "cancel"
+      },
+      {
+        "question": "How does the portal work?",
+        "group": "underspecified",
+        "expected": null,
+        "selected": null
+      },
+      {
+        "question": "What is the process?",
+        "group": "underspecified",
+        "expected": null,
+        "selected": null
+      },
+      {
+        "question": "Where do I sign in?",
+        "group": "underspecified",
+        "expected": null,
+        "selected": null
+      },
+      {
+        "question": "What are my options?",
+        "group": "underspecified",
+        "expected": null,
+        "selected": null
+      },
+      {
+        "question": "Can you help me?",
+        "group": "underspecified",
+        "expected": null,
+        "selected": null
+      },
+      {
+        "question": "Who can I contact?",
+        "group": "underspecified",
+        "expected": null,
+        "selected": null
+      }
+    ]
+  },
+  "min_terms_2": {
+    "questions": 48,
+    "supported": 24,
+    "correct_sources": 21,
+    "should_decline": 24,
+    "false_answers": 6,
+    "cases": [
+      {
+        "question": "How do I request written feedback on my CV?",
+        "group": "resume",
+        "expected": "resume",
+        "selected": "resume"
+      },
+      {
+        "question": "Where do I upload a PDF for a r\u00e9sum\u00e9 review?",
+        "group": "resume",
+        "expected": "resume",
+        "selected": "resume"
+      },
+      {
+        "question": "Can I submit my resume under Documents?",
+        "group": "resume",
+        "expected": "resume",
+        "selected": "resume"
+      },
+      {
+        "question": "How do I upload my CV?",
+        "group": "resume",
+        "expected": "resume",
+        "selected": "resume"
+      },
+      {
+        "question": "Where do I book a practice interview?",
+        "group": "interview",
+        "expected": "interview",
+        "selected": "interview"
+      },
+      {
+        "question": "Do I attach a job description for my mock interview?",
+        "group": "interview",
+        "expected": "interview",
+        "selected": "interview"
+      },
+      {
+        "question": "Can I book a mock interview from Appointments?",
+        "group": "interview",
+        "expected": "interview",
+        "selected": "interview"
+      },
+      {
+        "question": "How do I book interview practice?",
+        "group": "interview",
+        "expected": "interview",
+        "selected": "interview"
+      },
+      {
+        "question": "Where do I register for the career fair?",
+        "group": "fair",
+        "expected": "fair",
+        "selected": "fair"
+      },
+      {
+        "question": "Should I bring student ID to the fair?",
+        "group": "fair",
+        "expected": "fair",
+        "selected": "fair"
+      },
+      {
+        "question": "Are career fair signups under Events?",
+        "group": "fair",
+        "expected": "fair",
+        "selected": "fair"
+      },
+      {
+        "question": "What should I bring to the fair?",
+        "group": "fair",
+        "expected": "fair",
+        "selected": "fair"
+      },
+      {
+        "question": "How do alumni request portal access?",
+        "group": "alumni",
+        "expected": "alumni",
+        "selected": "alumni"
+      },
+      {
+        "question": "Can I email the alumni office for portal access?",
+        "group": "alumni",
+        "expected": "alumni",
+        "selected": "alumni"
+      },
+      {
+        "question": "Who handles alumni accounts?",
+        "group": "alumni",
+        "expected": "alumni",
+        "selected": null
+      },
+      {
+        "question": "How do graduates request portal access?",
+        "group": "alumni",
+        "expected": "alumni",
+        "selected": "alumni"
+      },
+      {
+        "question": "How do employers post a job?",
+        "group": "employer",
+        "expected": "employer",
+        "selected": "employer"
+      },
+      {
+        "question": "Can we post jobs through the employer portal?",
+        "group": "employer",
+        "expected": "employer",
+        "selected": "employer"
+      },
+      {
+        "question": "Is organization verification required to post a job?",
+        "group": "employer",
+        "expected": "employer",
+        "selected": "employer"
+      },
+      {
+        "question": "How do employers create a listing?",
+        "group": "employer",
+        "expected": "employer",
+        "selected": null
+      },
+      {
+        "question": "How can I reschedule an appointment?",
+        "group": "cancel",
+        "expected": "cancel",
+        "selected": "cancel"
+      },
+      {
+        "question": "Where is Change in My bookings?",
+        "group": "cancel",
+        "expected": "cancel",
+        "selected": "cancel"
+      },
+      {
+        "question": "Can I cancel from My bookings?",
+        "group": "cancel",
+        "expected": "cancel",
+        "selected": "cancel"
+      },
+      {
+        "question": "How do I cancel?",
+        "group": "cancel",
+        "expected": "cancel",
+        "selected": null
+      },
+      {
+        "question": "Can I upload a photo to the library?",
+        "group": "unsupported",
+        "expected": null,
+        "selected": null
+      },
+      {
+        "question": "Where is the financial aid office?",
+        "group": "unsupported",
+        "expected": null,
+        "selected": null
+      },
+      {
+        "question": "Do I need ID to rent a car?",
+        "group": "unsupported",
+        "expected": null,
+        "selected": null
+      },
+      {
+        "question": "Can I cancel my meal plan?",
+        "group": "unsupported",
+        "expected": null,
+        "selected": null
+      },
+      {
+        "question": "Is this a fair price for a laptop?",
+        "group": "unsupported",
+        "expected": null,
+        "selected": null
+      },
+      {
+        "question": "Can alumni get free parking?",
+        "group": "unsupported",
+        "expected": null,
+        "selected": null
+      },
+      {
+        "question": "Where do I book a study room?",
+        "group": "unsupported",
+        "expected": null,
+        "selected": null
+      },
+      {
+        "question": "Can I register for calculus?",
+        "group": "unsupported",
+        "expected": null,
+        "selected": null
+      },
+      {
+        "question": "How do I change my address?",
+        "group": "unsupported",
+        "expected": null,
+        "selected": null
+      },
+      {
+        "question": "Can I request a transcript?",
+        "group": "unsupported",
+        "expected": null,
+        "selected": null
+      },
+      {
+        "question": "When will my job pay me?",
+        "group": "unsupported",
+        "expected": null,
+        "selected": null
+      },
+      {
+        "question": "Can I attach a PDF to my housing form?",
+        "group": "unsupported",
+        "expected": null,
+        "selected": null
+      },
+      {
+        "question": "How long does a resume review take?",
+        "group": "missing_detail",
+        "expected": null,
+        "selected": "resume"
+      },
+      {
+        "question": "Can I record a mock interview?",
+        "group": "missing_detail",
+        "expected": null,
+        "selected": "interview"
+      },
+      {
+        "question": "Which companies attend the career fair?",
+        "group": "missing_detail",
+        "expected": null,
+        "selected": "fair"
+      },
+      {
+        "question": "Does alumni portal access expire?",
+        "group": "missing_detail",
+        "expected": null,
+        "selected": "alumni"
+      },
+      {
+        "question": "How much does it cost to post a job?",
+        "group": "missing_detail",
+        "expected": null,
+        "selected": "employer"
+      },
+      {
+        "question": "Is there a fee to cancel an appointment?",
+        "group": "missing_detail",
+        "expected": null,
+        "selected": "cancel"
+      },
+      {
+        "question": "How does the portal work?",
+        "group": "underspecified",
+        "expected": null,
+        "selected": null
+      },
+      {
+        "question": "What is the process?",
+        "group": "underspecified",
+        "expected": null,
+        "selected": null
+      },
+      {
+        "question": "Where do I sign in?",
+        "group": "underspecified",
+        "expected": null,
+        "selected": null
+      },
+      {
+        "question": "What are my options?",
+        "group": "underspecified",
+        "expected": null,
+        "selected": null
+      },
+      {
+        "question": "Can you help me?",
+        "group": "underspecified",
+        "expected": null,
+        "selected": null
+      },
+      {
+        "question": "Who can I contact?",
+        "group": "underspecified",
+        "expected": null,
+        "selected": null
+      }
+    ]
+  }
+}
